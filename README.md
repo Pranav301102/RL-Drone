@@ -4,7 +4,7 @@ PPO-based drone reinforcement learning using **gym-pybullet-drones** with realis
 
 ## Features
 
-- ✨ **Fast Training**: 3-5x faster convergence using PPO instead of SAC
+- ✨ **Fast Training**: 35x faster convergence using PPO instead of SAC
 - 🎯 **Realistic 3D Physics**: Full PyBullet simulation with Crazyflie 2.x dynamics
 - 🚀 **Vectorized Environments**: 8-12 parallel environments for massive speedup
 - 📊 **TensorBoard Integration**: Real-time training visualization
@@ -301,3 +301,5 @@ This implementation is based on:
 ## License
 
 MIT License
+
+python train_pybullet.py --env navigate --act pid --timesteps 100000 --n-envs 8 --eval-freq 5000

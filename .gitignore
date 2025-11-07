@@ -58,3 +58,9 @@ events.out.tfevents.*
 # Temporary files
 *.tmp
 *.bak
+
+# Gym-pybullet-drones
+.gym-pybullet-drones
+.gym-pybullet-drones/.*
+.gym-pybullet-drones/.*/.*
+.gym-pybullet-drones/.*/.*
