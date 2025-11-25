@@ -1,10 +1,7 @@
 # Fast-Training Deep RL Drone Simulator
 
-PPO-based drone reinforcement learning using **gym-pybullet-drones** with realistic 3D physics. Optimized for RTX 4060 / Apple Silicon. Train a working drone controller in **2-4 hours** instead of 24-48 hours!
 
 ## Features
-
-- ✨ **Fast Training**: 35x faster convergence using PPO instead of SAC
 - 🎯 **Realistic 3D Physics**: Full PyBullet simulation with Crazyflie 2.x dynamics
 - 🚀 **Vectorized Environments**: 8-12 parallel environments for massive speedup
 - 📊 **TensorBoard Integration**: Real-time training visualization
